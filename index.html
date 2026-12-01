@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Internet Archive Browser</title>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="UTF-8" />
+  <script src="https://cdn.tailwindcss.com"></script>
+<link rel="preload" as="script" href="/archive-browser/assets/internet_archive_dioxus_app-65b53c7779c43436.js" crossorigin><link rel="preload" as="fetch" type="application/wasm" href="/archive-browser/assets/internet_archive_dioxus_app_bg-1f1a94908789d475.wasm" crossorigin></head>
+  <body>
+    <div id="main"></div>
+  <script>
+            // We can't use a module script here because we need to start the script immediately when streaming
+            import("/archive-browser/assets/internet_archive_dioxus_app-65b53c7779c43436.js").then(
+                ({ default: init }) => {
+                init("/archive-browser/assets/internet_archive_dioxus_app_bg-1f1a94908789d475.wasm").then((wasm) => {
+                    if (wasm.__wbindgen_start == undefined) {
+                    wasm.main();
+                    }
+                });
+                }
+            );
+            </script>
+            
+            </body>
+</html>
